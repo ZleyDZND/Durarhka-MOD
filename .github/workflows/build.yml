@@ -43,25 +43,18 @@ jobs:
             safe=$(echo "$1" | tr './$' '___')
             javap -public -cp "$CP" "$1" > "api/$safe.txt" 2>&1
           }
-          dump net.minecraft.client.gui.components.AbstractWidget
-          dump net.minecraft.client.gui.components.AbstractButton
-          dump net.minecraft.client.gui.components.Button
-          dump net.minecraft.client.gui.components.Renderable
-          dump net.minecraft.client.gui.components.events.GuiEventListener
-          dump net.minecraft.client.gui.components.events.AbstractContainerEventHandler
-          dump net.minecraft.client.gui.screens.inventory.AbstractContainerScreen
-          dump net.minecraft.client.gui.screens.inventory.InventoryScreen
-          dump net.minecraft.client.input.MouseButtonEvent
-          dump net.minecraft.client.input.KeyEvent
-          dump 'net.neoforged.neoforge.client.event.ScreenEvent$Init$Post'
-          dump net.neoforged.neoforge.client.network.ClientPacketDistributor
-          dump net.neoforged.neoforge.network.PacketDistributor
-          dump net.neoforged.neoforge.network.registration.PayloadRegistrar
-          dump net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent
-          dump net.minecraft.world.item.component.CustomData
-          dump net.minecraft.nbt.CompoundTag
-          dump net.minecraft.resources.Identifier
-          dump net.minecraft.client.Minecraft
+                    dump net.minecraft.client.gui.GuiGraphicsExtractor
+          dump net.minecraft.client.gui.screens.Screen
+          dump net.minecraft.client.gui.Font
+          dump net.minecraft.client.gui.ActiveTextCollector
+          dump 'net.minecraft.client.gui.components.Button$Builder'
+          dump 'net.minecraft.client.gui.components.AbstractWidget$WithInactiveMessage'
+          dump net.minecraft.client.input.InputWithModifiers
+          dump net.minecraft.client.gui.narration.NarrationElementOutput
+          dump net.minecraft.world.item.ItemStack
+          dump net.minecraft.core.component.DataComponents
+          dump net.minecraft.network.chat.Component
+          dump net.minecraft.util.ARGB
 
       - name: Save API dump to repo
         if: always()
