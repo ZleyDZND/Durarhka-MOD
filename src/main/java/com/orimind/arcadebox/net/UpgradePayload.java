@@ -31,7 +31,7 @@ public record UpgradePayload(boolean success, int newLevel) implements CustomPac
     public static void handle(UpgradePayload payload, IPayloadContext context) {
         context.enqueueWork(() -> {
             if (context.player() instanceof ServerPlayer player) {
-                UpgraderLogic.apply(player, payload.success(), payload.newLevel());
+                UpgraderLogic.apply(player);
             }
         });
     }
