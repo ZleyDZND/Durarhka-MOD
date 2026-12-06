@@ -2,6 +2,8 @@ name: Build ArcadeBox
 
 on:
   push:
+    paths-ignore:
+      - 'logs/**'
   workflow_dispatch:
 
 permissions:
@@ -20,53 +22,39 @@ jobs:
           distribution: temurin
           java-version: '25'
 
+      - name: Set up Gradle cache
+        uses: gradle/actions/setup-gradle@v4
+
       - name: Make gradlew executable
         run: chmod +x gradlew
 
-      - name: Build mod
-        run: ./gradlew build --no-daemon --no-configuration-cache --stacktrace
-
-      - name: Dump Minecraft API
-        if: always()
+      - name: Build mod and save log
         run: |
           set +e
-          mkdir -p api
-          find_jar() {
-            for j in $(find build/moddev ~/.gradle/caches -name '*.jar' 2>/dev/null); do
-              if unzip -l "$j" 2>/dev/null | grep -q "$1"; then echo "$j"; return; fi
-            done
-          }
-          MC=$(find_jar 'net/minecraft/client/gui/screens/Screen.class')
-          NEO=$(find_jar 'net/neoforged/neoforge/client/event/ScreenEvent.class')
-          CP="$MC:$NEO"
-          dump() {
-            safe=$(echo "$1" | tr './$' '___')
-            javap -protected -cp "$CP" "$1" > "api/prot_$safe.txt" 2>&1
-          }
-          dump net.minecraft.client.gui.screens.Screen
-          dump net.minecraft.client.gui.components.AbstractWidget
-          dump net.minecraft.client.gui.components.AbstractButton
-          dump 'net.minecraft.client.gui.components.Button$OnPress'
-          dump 'net.minecraft.client.gui.components.Button$Builder'
-          dump net.minecraft.client.input.KeyEvent
-          dump net.minecraft.network.chat.Component
-          dump net.minecraft.world.item.ItemStack
-          dump net.minecraft.core.component.DataComponents
-          dump net.minecraft.util.ARGB
-          exit 0
+          mkdir -p logs
+          ./gradlew build --no-daemon --no-configuration-cache --stacktrace 2>&1 | tee logs/latest-build.log
+          exit ${PIPESTATUS[0]}
 
-      - name: Save API dump to repo
+      - name: Save build log to repo
         if: always()
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git pull --rebase || true
-          git add api
-          git commit -m "API dump split" || echo "nothing to commit"
+          git add logs/latest-build.log
+          git commit -m "Save build log [skip ci]" || echo "nothing to commit"
           git push || echo "push failed"
 
       - name: Upload jar
+        if: success()
         uses: actions/upload-artifact@v4
         with:
           name: ArcadeBox-mod
           path: build/libs/*.jar
+
+      - name: Upload build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: logs/latest-build.log
