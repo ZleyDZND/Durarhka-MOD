@@ -8,7 +8,7 @@ Creating Minecraft artifacts without recompilation.
 Loaded 135 artifacts from /home/runner/work/Durarhka-MOD/Durarhka-MOD/build/tmp/createMinecraftArtifacts/nfrt_artifact_manifest.properties
 [1m*** Started working on [4mdownloadManifest[23;0m[23;0m
   ↓ https://piston-meta.mojang.com/mc/game/version_manifest_v2.json
- [1m[92m✓[23;0m Completed [4mdownloadManifest[23;0m in 0.45s
+ [1m[92m✓[23;0m Completed [4mdownloadManifest[23;0m in 0.39s
 [1m*** Started working on [4mdownloadJson[23;0m[23;0m
  [1m[92m✓[23;0m Completed [4mdownloadJson[23;0m in 0.00s
 [1m*** Started working on [4mdownloadClient[23;0m[23;0m
@@ -23,7 +23,7 @@ Loaded 135 artifacts from /home/runner/work/Durarhka-MOD/Durarhka-MOD/build/tmp/
  [1m[92m♻[23;0m Used cache of [4mcopyUnpatchedClasses[23;0m in 0.00s
 [1m*** Started working on [4mapplyDevTransforms[23;0m[23;0m
  [1m[92m♻[23;0m Used cache of [4mapplyDevTransforms[23;0m in 0.00s
-Total runtime: 2.06s
+Total runtime: 1.34s
 
 
 > Task :compileJava
@@ -417,10 +417,16 @@ import com.orimind.arcadebox.client.ui.UITheme;
                     ^
   symbol:   variable UITheme
   location: class UpgraderScreen
-78 errors
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/net/UpgradePayload.java:34: error: method apply in class UpgraderLogic cannot be applied to given types;
+                UpgraderLogic.apply(player, payload.success(), payload.newLevel());
+                             ^
+  required: ServerPlayer
+  found:    ServerPlayer,boolean,int
+  reason: actual and formal argument lists differ in length
+79 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1796574001340.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1796574140794.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/Durarhka-MOD/Durarhka-MOD/build/reports/problems/problems-report.html
 
@@ -429,6 +435,12 @@ FAILURE: Build failed with an exception.
 * What went wrong:
 Execution failed for task ':compileJava'.
 > Compilation failed; see the compiler output below.
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/net/UpgradePayload.java:34: error: method apply in class UpgraderLogic cannot be applied to given types;
+                  UpgraderLogic.apply(player, payload.success(), payload.newLevel());
+                               ^
+    required: ServerPlayer
+    found:    ServerPlayer,boolean,int
+    reason: actual and formal argument lists differ in length
   /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:7: error: cannot find symbol
   import com.orimind.arcadebox.client.ui.UITheme;
                                         ^
@@ -819,7 +831,7 @@ Execution failed for task ':compileJava'.
                            ^
     symbol:   method setScreen(UpgraderScreen)
     location: variable minecraft of type Minecraft
-  78 errors
+  79 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
@@ -858,40 +870,15 @@ org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':compile
 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:328)
 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:459)
 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:376)
-	at org.gradle.execution.plan.DefaultPlanExecutor.process(DefaultPlanExecutor.java:111)
-	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.executeWithServices(DefaultTaskExecutionGraph.java:146)
-	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.execute(DefaultTaskExecutionGraph.java:131)
-	at org.gradle.execution.SelectedTaskExecutionAction.execute(SelectedTaskExecutionAction.java:35)
-	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:54)
-	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:43)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
-	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor.execute(BuildOperationFiringBuildWorkerExecutor.java:40)
-	at org.gradle.internal.build.DefaultBuildLifecycleController.lambda$executeTasks$10(DefaultBuildLifecycleController.java:313)
-	at org.gradle.internal.model.StateTransitionController.doTransition(StateTransitionController.java:266)
-	at org.gradle.internal.model.StateTransitionController.lambda$tryTransition$8(StateTransitionController.java:177)
-	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.java:45)
-	at org.gradle.internal.model.StateTransitionController.tryTransition(StateTransitionController.java:177)
-	at org.gradle.internal.build.DefaultBuildLifecycleController.executeTasks(DefaultBuildLifecycleController.java:304)
-	at org.gradle.internal.build.DefaultBuildWorkGraphController$DefaultBuildWorkGraph.runWork(DefaultBuildWorkGraphController.java:220)
-	at org.gradle.internal.work.DefaultWorkerLeaseService.lambda$withLocksAcquired$0(DefaultWorkerLeaseService.java:269)
-	at org.gradle.internal.work.ResourceLockStatistics$1.measure(ResourceLockStatistics.java:42)
-	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocksAcquired(DefaultWorkerLeaseService.java:267)
-	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerLeaseService.java:259)
-	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:127)
-	at org.gradle.composite.internal.DefaultBuildController.doRun(DefaultBuildController.java:181)
-	at org.gradle.composite.internal.DefaultBuildController.access$000(DefaultBuildController.java:50)
-	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.lambda$run$0(DefaultBuildController.java:198)
-	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:84)
-	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.run(DefaultBuildController.java:198)
 	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
 Caused by: org.gradle.api.internal.tasks.compile.CompilationFailedException: Compilation failed; see the compiler output below.
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/net/UpgradePayload.java:34: error: method apply in class UpgraderLogic cannot be applied to given types;
+                UpgraderLogic.apply(player, payload.success(), payload.newLevel());
+                             ^
+  required: ServerPlayer
+  found:    ServerPlayer,boolean,int
+  reason: actual and formal argument lists differ in length
 /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:7: error: cannot find symbol
 import com.orimind.arcadebox.client.ui.UITheme;
                                       ^
@@ -1282,7 +1269,7 @@ import com.orimind.arcadebox.client.ui.UITheme;
                          ^
   symbol:   method setScreen(UpgraderScreen)
   location: variable minecraft of type Minecraft
-78 errors
+79 errors
 	at org.gradle.api.internal.tasks.compile.JdkJavaCompiler.execute(JdkJavaCompiler.java:89)
 	at org.gradle.api.internal.tasks.compile.JdkJavaCompiler.execute(JdkJavaCompiler.java:50)
 	at org.gradle.api.internal.tasks.compile.NormalizingJavaCompiler.delegateAndHandleErrors(NormalizingJavaCompiler.java:98)
@@ -1408,7 +1395,7 @@ import com.orimind.arcadebox.client.ui.UITheme;
 	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:31)
 	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(DefaultExecutionEngine.java:64)
 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:132)
-	... 61 more
+	... 30 more
 
 
 Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
@@ -1417,5 +1404,5 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD FAILED in 14s
+BUILD FAILED in 15s
 2 actionable tasks: 2 executed
