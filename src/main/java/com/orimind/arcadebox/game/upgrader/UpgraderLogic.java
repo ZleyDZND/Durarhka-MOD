@@ -35,10 +35,10 @@ public final class UpgraderLogic {
             CustomData.update(DataComponents.CUSTOM_DATA, stack, tag -> tag.putInt(UpgraderMath.LEVEL_KEY, level));
             stack.set(DataComponents.CUSTOM_NAME,
                     Component.literal(UpgraderMath.stars(level) + " +" + level + " " + stack.getItemName().getString()));
-            player.displayClientMessage(Component.translatable("arcadebox.upgrader.success", level), true);
+            player.sendSystemMessage(Component.translatable("arcadebox.upgrader.success", level));
         } else {
             stack.shrink(1);
-            player.displayClientMessage(Component.translatable("arcadebox.upgrader.fail"), true);
+            player.sendSystemMessage(Component.translatable("arcadebox.upgrader.fail"));
         }
     }
 }
