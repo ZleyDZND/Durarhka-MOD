@@ -1,0 +1,4 @@
+Compiled from "ClientPacketDistributor.java"
+public final class net.neoforged.neoforge.client.network.ClientPacketDistributor {
+  public static void sendToServer(net.minecraft.network.protocol.common.custom.CustomPacketPayload, net.minecraft.network.protocol.common.custom.CustomPacketPayload...);
+}

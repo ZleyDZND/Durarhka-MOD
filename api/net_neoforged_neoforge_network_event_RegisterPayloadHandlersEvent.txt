@@ -1,0 +1,5 @@
+Compiled from "RegisterPayloadHandlersEvent.java"
+public class net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent extends net.neoforged.bus.api.Event implements net.neoforged.fml.event.IModBusEvent {
+  public net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent();
+  public net.neoforged.neoforge.network.registration.PayloadRegistrar registrar(java.lang.String);
+}

@@ -1,0 +1,4 @@
+Compiled from "ScreenEvent.java"
+public class net.neoforged.neoforge.client.event.ScreenEvent$Init$Post extends net.neoforged.neoforge.client.event.ScreenEvent$Init {
+  public net.neoforged.neoforge.client.event.ScreenEvent$Init$Post(net.minecraft.client.gui.screens.Screen, java.util.List<net.minecraft.client.gui.components.events.GuiEventListener>, java.util.function.Consumer<net.minecraft.client.gui.components.events.GuiEventListener>, java.util.function.Consumer<net.minecraft.client.gui.components.events.GuiEventListener>);
+}
