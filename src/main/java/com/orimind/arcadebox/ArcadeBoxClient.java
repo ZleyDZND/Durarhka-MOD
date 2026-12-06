@@ -47,7 +47,7 @@ public final class ArcadeBoxClient {
 
         Button button = Button.builder(
                 Component.translatable("arcadebox.menu.button"),
-                pressed -> Minecraft.getInstance().setScreen(new MenuScreen(event.getScreen())))
+                pressed -> Minecraft.getInstance().setScreenAndShow(new MenuScreen(event.getScreen())))
                 .bounds(x, y, 62, 20)
                 .build();
 
@@ -303,7 +303,7 @@ public final class ArcadeBoxClient {
 
         @Override
         public void onClose() {
-            minecraft.setScreen(parent);
+            minecraft.setScreenAndShow(parent);
         }
 
         @Override
@@ -441,22 +441,22 @@ public final class ArcadeBoxClient {
             List<Rect> cards = menuCards();
 
             if (cards.get(0).contains(mouseX, mouseY)) {
-                minecraft.setScreen(new DurakScreen(this));
+                minecraft.setScreenAndShow(new DurakScreen(this));
                 return true;
             }
 
             if (cards.get(1).contains(mouseX, mouseY)) {
-                minecraft.setScreen(new UnoScreen(this));
+                minecraft.setScreenAndShow(new UnoScreen(this));
                 return true;
             }
 
             if (cards.get(2).contains(mouseX, mouseY)) {
-                minecraft.setScreen(new PlinkoScreen(this));
+                minecraft.setScreenAndShow(new PlinkoScreen(this));
                 return true;
             }
 
             if (cards.get(3).contains(mouseX, mouseY)) {
-                minecraft.setScreen(new UpgraderScreen(this));
+                minecraft.setScreenAndShow(new UpgraderScreen(this));
                 return true;
             }
 
