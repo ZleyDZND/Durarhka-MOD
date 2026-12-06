@@ -30,7 +30,7 @@ jobs:
         if: always()
         run: |
           set +e
-          mkdir -p api
+          rm -rf api && mkdir -p api
           find_jar() {
             for j in $(find build/moddev ~/.gradle/caches -name '*.jar' 2>/dev/null); do
               if unzip -l "$j" 2>/dev/null | grep -q "$1"; then echo "$j"; return; fi
@@ -38,48 +38,39 @@ jobs:
           }
           MC=$(find_jar 'net/minecraft/client/gui/screens/Screen.class')
           NEO=$(find_jar 'net/neoforged/neoforge/client/event/ScreenEvent.class')
-          echo "MC jar: $MC"  > api/api-dump.txt
-          echo "NEO jar: $NEO" >> api/api-dump.txt
           CP="$MC:$NEO"
-          unzip -l "$MC" | grep -o 'net/minecraft/client/gui/[A-Za-z0-9_/$]*\.class' | sort > api/gui-classes.txt
-          unzip -l "$MC" | grep -o 'net/minecraft/client/input/[A-Za-z0-9_/$]*\.class' | sort >> api/gui-classes.txt
-          for c in \
-            net.minecraft.client.gui.screens.Screen \
-            net.minecraft.client.gui.GuiGraphics \
-            net.minecraft.client.gui.GuiGraphicsExtractor \
-            net.minecraft.client.gui.components.AbstractWidget \
-            net.minecraft.client.gui.components.AbstractButton \
-            net.minecraft.client.gui.components.Button \
-            net.minecraft.client.gui.components.events.GuiEventListener \
-            net.minecraft.client.gui.screens.inventory.AbstractContainerScreen \
-            net.minecraft.client.gui.screens.inventory.InventoryScreen \
-            net.minecraft.client.gui.Font \
-            net.minecraft.client.input.MouseButtonEvent \
-            net.minecraft.client.input.KeyEvent \
-            net.minecraft.resources.ResourceLocation \
-            net.minecraft.resources.Identifier \
-            net.minecraft.Util \
-            net.minecraft.util.Util \
-            net.minecraft.world.item.component.CustomData \
-            net.minecraft.nbt.CompoundTag \
-            'net.neoforged.neoforge.client.event.ScreenEvent$Init' \
-            'net.neoforged.neoforge.client.event.ScreenEvent$Init$Post' \
-            net.neoforged.neoforge.client.network.ClientPacketDistributor \
-            net.neoforged.neoforge.network.PacketDistributor \
-            net.neoforged.neoforge.network.registration.PayloadRegistrar \
-            net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent
-          do
-            echo "===== $c" >> api/api-dump.txt
-            javap -public -cp "$CP" "$c" >> api/api-dump.txt 2>&1
-          done
+          dump() {
+            safe=$(echo "$1" | tr './$' '___')
+            javap -public -cp "$CP" "$1" > "api/$safe.txt" 2>&1
+          }
+          dump net.minecraft.client.gui.components.AbstractWidget
+          dump net.minecraft.client.gui.components.AbstractButton
+          dump net.minecraft.client.gui.components.Button
+          dump net.minecraft.client.gui.components.Renderable
+          dump net.minecraft.client.gui.components.events.GuiEventListener
+          dump net.minecraft.client.gui.components.events.AbstractContainerEventHandler
+          dump net.minecraft.client.gui.screens.inventory.AbstractContainerScreen
+          dump net.minecraft.client.gui.screens.inventory.InventoryScreen
+          dump net.minecraft.client.input.MouseButtonEvent
+          dump net.minecraft.client.input.KeyEvent
+          dump 'net.neoforged.neoforge.client.event.ScreenEvent$Init$Post'
+          dump net.neoforged.neoforge.client.network.ClientPacketDistributor
+          dump net.neoforged.neoforge.network.PacketDistributor
+          dump net.neoforged.neoforge.network.registration.PayloadRegistrar
+          dump net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent
+          dump net.minecraft.world.item.component.CustomData
+          dump net.minecraft.nbt.CompoundTag
+          dump net.minecraft.resources.Identifier
+          dump net.minecraft.client.Minecraft
 
       - name: Save API dump to repo
         if: always()
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
+          git pull --rebase || true
           git add api
-          git commit -m "API dump" || echo "nothing to commit"
+          git commit -m "API dump split" || echo "nothing to commit"
           git push || echo "push failed"
 
       - name: Upload jar
