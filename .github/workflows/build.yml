@@ -41,20 +41,19 @@ jobs:
           CP="$MC:$NEO"
           dump() {
             safe=$(echo "$1" | tr './$' '___')
-            javap -public -cp "$CP" "$1" > "api/$safe.txt" 2>&1
+            javap -protected -cp "$CP" "$1" > "api/prot_$safe.txt" 2>&1
           }
-                    dump net.minecraft.client.gui.GuiGraphicsExtractor
           dump net.minecraft.client.gui.screens.Screen
-          dump net.minecraft.client.gui.Font
-          dump net.minecraft.client.gui.ActiveTextCollector
+          dump net.minecraft.client.gui.components.AbstractWidget
+          dump net.minecraft.client.gui.components.AbstractButton
+          dump 'net.minecraft.client.gui.components.Button$OnPress'
           dump 'net.minecraft.client.gui.components.Button$Builder'
-          dump 'net.minecraft.client.gui.components.AbstractWidget$WithInactiveMessage'
-          dump net.minecraft.client.input.InputWithModifiers
-          dump net.minecraft.client.gui.narration.NarrationElementOutput
+          dump net.minecraft.client.input.KeyEvent
+          dump net.minecraft.network.chat.Component
           dump net.minecraft.world.item.ItemStack
           dump net.minecraft.core.component.DataComponents
-          dump net.minecraft.network.chat.Component
           dump net.minecraft.util.ARGB
+          exit 0
 
       - name: Save API dump to repo
         if: always()
