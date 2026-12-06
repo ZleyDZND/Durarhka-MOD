@@ -33,6 +33,7 @@ jobs:
           set +e
           mkdir -p logs
           ./gradlew build --no-daemon --no-configuration-cache --stacktrace 2>&1 | tee logs/latest-build.log
+          grep -A2 "error:" logs/latest-build.log > logs/errors.txt
           exit ${PIPESTATUS[0]}
 
       - name: Save build log to repo
@@ -41,7 +42,7 @@ jobs:
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git pull --rebase || true
-          git add logs/latest-build.log
+          git add logs/
           git commit -m "Save build log [skip ci]" || echo "nothing to commit"
           git push || echo "push failed"
 
