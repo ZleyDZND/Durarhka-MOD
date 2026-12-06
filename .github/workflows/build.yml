@@ -30,7 +30,7 @@ jobs:
         if: always()
         run: |
           set +e
-          rm -rf api && mkdir -p api
+          mkdir -p api
           find_jar() {
             for j in $(find build/moddev ~/.gradle/caches -name '*.jar' 2>/dev/null); do
               if unzip -l "$j" 2>/dev/null | grep -q "$1"; then echo "$j"; return; fi
