@@ -8,13 +8,13 @@ Creating Minecraft artifacts without recompilation.
 Loaded 135 artifacts from /home/runner/work/Durarhka-MOD/Durarhka-MOD/build/tmp/createMinecraftArtifacts/nfrt_artifact_manifest.properties
 [1m*** Started working on [4mdownloadManifest[23;0m[23;0m
   ↓ https://piston-meta.mojang.com/mc/game/version_manifest_v2.json
- [1m[92m✓[23;0m Completed [4mdownloadManifest[23;0m in 0.53s
+ [1m[92m✓[23;0m Completed [4mdownloadManifest[23;0m in 0.50s
 [1m*** Started working on [4mdownloadJson[23;0m[23;0m
  [1m[92m✓[23;0m Completed [4mdownloadJson[23;0m in 0.00s
-[1m*** Started working on [4mdownloadServer[23;0m[23;0m
 [1m*** Started working on [4mdownloadClient[23;0m[23;0m
- [1m[92m✓[23;0m Completed [4mdownloadServer[23;0m in 0.04s
- [1m[92m✓[23;0m Completed [4mdownloadClient[23;0m in 0.04s
+[1m*** Started working on [4mdownloadServer[23;0m[23;0m
+ [1m[92m✓[23;0m Completed [4mdownloadServer[23;0m in 0.03s
+ [1m[92m✓[23;0m Completed [4mdownloadClient[23;0m in 0.03s
 [1m*** Started working on [4mpreProcessJar[23;0m[23;0m
  [1m[92m♻[23;0m Used cache of [4mpreProcessJar[23;0m in 0.00s
 [1m*** Started working on [4mbinaryPatch[23;0m[23;0m
@@ -23,10 +23,10 @@ Loaded 135 artifacts from /home/runner/work/Durarhka-MOD/Durarhka-MOD/build/tmp/
  [1m[92m♻[23;0m Used cache of [4mcopyUnpatchedClasses[23;0m in 0.00s
 [1m*** Started working on [4mapplyDevTransforms[23;0m[23;0m
  [1m[92m♻[23;0m Used cache of [4mapplyDevTransforms[23;0m in 0.00s
-Total runtime: 1.88s
+Total runtime: 1.97s
 
 
-> Task :compileJava
+> Task :compileJava FROM-CACHE
 > Task :generateModMetadata
 > Task :processResources
 > Task :classes
@@ -39,7 +39,7 @@ Total runtime: 1.88s
 > Task :test NO-SOURCE
 > Task :check UP-TO-DATE
 > Task :build
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1796577090939.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1796577411964.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/Durarhka-MOD/Durarhka-MOD/build/reports/problems/problems-report.html
 
@@ -49,5 +49,5 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 20s
-5 actionable tasks: 5 executed
+BUILD SUCCESSFUL in 16s
+5 actionable tasks: 4 executed, 1 from cache
