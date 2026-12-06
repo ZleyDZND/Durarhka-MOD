@@ -274,28 +274,25 @@ public final class ArcadeBoxClient {
             return false;
         }
 
-        @Override
-        public boolean mouseClicked(
-                MouseButtonEvent event,
-                boolean doubleClick) {
+@Override
+public boolean mouseClicked(
+        MouseButtonEvent event,
+        boolean doubleClick) {
 
-            if (event.button() == 0) {
-                if (backRect().contains(event.x(), event.y())) {
-                    onClose();
-                    return true;
-                }
+    double mouseX = event.x();
+    double mouseY = event.y();
 
-                if (handleArcadeClick(
-                        event.x(),
-                        event.y(),
-                        event.button())) {
+    if (backRect().contains(mouseX, mouseY)) {
+        onClose();
+        return true;
+    }
 
-                    return true;
-                }
-            }
+    if (handleArcadeClick(mouseX, mouseY, event.input())) {
+        return true;
+    }
 
-            return super.mouseClicked(event, doubleClick);
-        }
+    return super.mouseClicked(event, doubleClick);
+}
 
         private Rect backRect() {
             return new Rect(12, 10, 56, 24);
