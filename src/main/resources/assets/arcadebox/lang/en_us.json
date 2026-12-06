@@ -1,0 +1,13 @@
+{
+  "itemGroup.arcadebox": "Example Mod Tab",
+  "block.arcadebox.example_block": "Example Block",
+  "item.arcadebox.example_item": "Example Item",
+
+  "arcadebox.configuration.title": "Arcade Box Configs",
+  "arcadebox.configuration.section.arcadebox.common.toml": "Arcade Box Configs",
+  "arcadebox.configuration.section.arcadebox.common.toml.title": "Arcade Box Configs",
+  "arcadebox.configuration.items": "Item List",
+  "arcadebox.configuration.logDirtBlock": "Log Dirt Block",
+  "arcadebox.configuration.magicNumberIntroduction": "Magic Number Text",
+  "arcadebox.configuration.magicNumber": "Magic Number"
+}
