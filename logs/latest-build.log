@@ -11,10 +11,10 @@ Loaded 135 artifacts from /home/runner/work/Durarhka-MOD/Durarhka-MOD/build/tmp/
  [1m[92m✓[23;0m Completed [4mdownloadManifest[23;0m in 0.45s
 [1m*** Started working on [4mdownloadJson[23;0m[23;0m
  [1m[92m✓[23;0m Completed [4mdownloadJson[23;0m in 0.00s
-[1m*** Started working on [4mdownloadServer[23;0m[23;0m
 [1m*** Started working on [4mdownloadClient[23;0m[23;0m
- [1m[92m✓[23;0m Completed [4mdownloadServer[23;0m in 0.04s
- [1m[92m✓[23;0m Completed [4mdownloadClient[23;0m in 0.04s
+[1m*** Started working on [4mdownloadServer[23;0m[23;0m
+ [1m[92m✓[23;0m Completed [4mdownloadClient[23;0m in 0.03s
+ [1m[92m✓[23;0m Completed [4mdownloadServer[23;0m in 0.03s
 [1m*** Started working on [4mpreProcessJar[23;0m[23;0m
  [1m[92m♻[23;0m Used cache of [4mpreProcessJar[23;0m in 0.00s
 [1m*** Started working on [4mbinaryPatch[23;0m[23;0m
@@ -23,25 +23,1393 @@ Loaded 135 artifacts from /home/runner/work/Durarhka-MOD/Durarhka-MOD/build/tmp/
  [1m[92m♻[23;0m Used cache of [4mcopyUnpatchedClasses[23;0m in 0.00s
 [1m*** Started working on [4mapplyDevTransforms[23;0m[23;0m
  [1m[92m♻[23;0m Used cache of [4mapplyDevTransforms[23;0m in 0.00s
-Total runtime: 1.77s
+Total runtime: 2.06s
 
 
 > Task :compileJava
-> Task :generateModMetadata
-> Task :processResources
-> Task :classes
-> Task :jarJar NO-SOURCE
-> Task :jar
-> Task :assemble
-> Task :compileTestJava NO-SOURCE
-> Task :processTestResources NO-SOURCE
-> Task :testClasses UP-TO-DATE
-> Task :test NO-SOURCE
-> Task :check UP-TO-DATE
-> Task :build
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1796572833250.json
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:7: error: cannot find symbol
+import com.orimind.arcadebox.client.ui.UITheme;
+                                      ^
+  symbol:   class UITheme
+  location: package com.orimind.arcadebox.client.ui
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:50: error: cannot find symbol
+                pressed -> Minecraft.getInstance().setScreen(new MenuScreen(event.getScreen())))
+                                                  ^
+  symbol:   method setScreen(MenuScreen)
+  location: class Minecraft
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:70: error: cannot find symbol
+            graphics.fill(x, y, x + w, y + h, UITheme.PANEL);
+                                              ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:71: error: cannot find symbol
+            graphics.outline(x, y, w, h, UITheme.STROKE);
+                                         ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:83: error: cannot find symbol
+            int background = hovered ? UITheme.PANEL_HOVER : UITheme.PANEL;
+                                       ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:83: error: cannot find symbol
+            int background = hovered ? UITheme.PANEL_HOVER : UITheme.PANEL;
+                                                             ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:92: error: cannot find symbol
+                    hovered ? UITheme.withAlpha(accent, 0.85f) : UITheme.STROKE);
+                              ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:92: error: cannot find symbol
+                    hovered ? UITheme.withAlpha(accent, 0.85f) : UITheme.STROKE);
+                                                                 ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:111: error: cannot find symbol
+                background = UITheme.blend(UITheme.PANEL_HOVER, accent, 0.24f);
+                                           ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:111: error: cannot find symbol
+                background = UITheme.blend(UITheme.PANEL_HOVER, accent, 0.24f);
+                             ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:113: error: cannot find symbol
+                background = UITheme.PANEL;
+                             ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:129: error: cannot find symbol
+                            ? (hovered ? accent : UITheme.STROKE)
+                                                  ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:130: error: cannot find symbol
+                            : UITheme.STROKE_SOFT);
+                              ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:137: error: cannot find symbol
+                    active ? UITheme.TEXT : UITheme.TEXT_FAINT);
+                             ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:137: error: cannot find symbol
+                    active ? UITheme.TEXT : UITheme.TEXT_FAINT);
+                                            ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:159: error: cannot find symbol
+                    hovered ? UITheme.ACCENT : 0xFF77777F);
+                              ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:219: error: cannot find symbol
+                    UITheme.BG,
+                    ^
+  symbol:   variable UITheme
+  location: class BaseArcadeScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:232: error: cannot find symbol
+                    UITheme.TEXT,
+                    ^
+  symbol:   variable UITheme
+  location: class BaseArcadeScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:242: error: cannot find symbol
+                    UITheme.ACCENT,
+                    ^
+  symbol:   variable UITheme
+  location: class BaseArcadeScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:252: error: cannot find symbol
+                    UITheme.STROKE);
+                    ^
+  symbol:   variable UITheme
+  location: class BaseArcadeScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:306: error: cannot find symbol
+            minecraft.setScreen(parent);
+                     ^
+  symbol:   method setScreen(Screen)
+  location: variable minecraft of type Minecraft
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:338: error: cannot find symbol
+                    UITheme.TEXT_DIM);
+                    ^
+  symbol:   variable UITheme
+  location: class MenuScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:347: error: cannot find symbol
+                    UITheme.ACCENT_DURAK,
+                    ^
+  symbol:   variable UITheme
+  location: class MenuScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:356: error: cannot find symbol
+                    UITheme.ACCENT_UNO,
+                    ^
+  symbol:   variable UITheme
+  location: class MenuScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:365: error: cannot find symbol
+                    UITheme.ACCENT_PLINKO,
+                    ^
+  symbol:   variable UITheme
+  location: class MenuScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:374: error: cannot find symbol
+                    UITheme.ACCENT_UPGRADER,
+                    ^
+  symbol:   variable UITheme
+  location: class MenuScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:423: error: cannot find symbol
+                    UITheme.TEXT,
+                    ^
+  symbol:   variable UITheme
+  location: class MenuScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:431: error: cannot find symbol
+                    UITheme.TEXT_DIM,
+                    ^
+  symbol:   variable UITheme
+  location: class MenuScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:444: error: cannot find symbol
+                minecraft.setScreen(new DurakScreen(this));
+                         ^
+  symbol:   method setScreen(DurakScreen)
+  location: variable minecraft of type Minecraft
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:449: error: cannot find symbol
+                minecraft.setScreen(new UnoScreen(this));
+                         ^
+  symbol:   method setScreen(UnoScreen)
+  location: variable minecraft of type Minecraft
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:454: error: cannot find symbol
+                minecraft.setScreen(new PlinkoScreen(this));
+                         ^
+  symbol:   method setScreen(PlinkoScreen)
+  location: variable minecraft of type Minecraft
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:459: error: cannot find symbol
+                minecraft.setScreen(new UpgraderScreen(this));
+                         ^
+  symbol:   method setScreen(UpgraderScreen)
+  location: variable minecraft of type Minecraft
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:490: error: cannot find symbol
+                    UITheme.TEXT_DIM,
+                    ^
+  symbol:   variable UITheme
+  location: class DurakScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:500: error: cannot find symbol
+                    game.trumpCard.red() ? 0xFFFF6B6B : UITheme.TEXT,
+                                                        ^
+  symbol:   variable UITheme
+  location: class DurakScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:521: error: cannot find symbol
+                        UITheme.ACCENT_DURAK);
+                        ^
+  symbol:   variable UITheme
+  location: class DurakScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:528: error: cannot find symbol
+                        UITheme.ACCENT_DURAK,
+                        ^
+  symbol:   variable UITheme
+  location: class DurakScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:541: error: cannot find symbol
+                        UITheme.TEXT);
+                        ^
+  symbol:   variable UITheme
+  location: class DurakScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:549: error: cannot find symbol
+                            UITheme.ACCENT_DURAK,
+                            ^
+  symbol:   variable UITheme
+  location: class DurakScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:561: error: cannot find symbol
+                            UITheme.BAD,
+                            ^
+  symbol:   variable UITheme
+  location: class DurakScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:584: error: cannot find symbol
+                        UITheme.ACCENT_DURAK);
+                        ^
+  symbol:   variable UITheme
+  location: class DurakScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:788: error: cannot find symbol
+                        game.winner == 0 ? UITheme.GOOD : UITheme.BAD);
+                                           ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:788: error: cannot find symbol
+                        game.winner == 0 ? UITheme.GOOD : UITheme.BAD);
+                                                          ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:795: error: cannot find symbol
+                        UITheme.ACCENT_UNO,
+                        ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:805: error: cannot find symbol
+                        UITheme.TEXT);
+                        ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:815: error: cannot find symbol
+                                ? UITheme.ACCENT_UNO
+                                  ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:816: error: cannot find symbol
+                                : UITheme.TEXT_DIM);
+                                  ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:823: error: cannot find symbol
+                        UITheme.ACCENT_UNO,
+                        ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:847: error: cannot find symbol
+                                ? UITheme.ACCENT_UNO
+                                  ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:848: error: cannot find symbol
+                                : UITheme.TEXT_DIM);
+                                  ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:877: error: cannot find symbol
+                        hovered ? UITheme.TEXT : UITheme.STROKE);
+                                  ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:877: error: cannot find symbol
+                        hovered ? UITheme.TEXT : UITheme.STROKE);
+                                                 ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:923: error: cannot find symbol
+                int color = card.wild() ? UITheme.ACCENT_UPGRADER : card.color().argb;
+                                          ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:937: error: cannot find symbol
+                        hovered ? UITheme.TEXT : UITheme.STROKE);
+                                  ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:937: error: cannot find symbol
+                        hovered ? UITheme.TEXT : UITheme.STROKE);
+                                                 ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:944: error: cannot find symbol
+                        UITheme.TEXT);
+                        ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1061: error: cannot find symbol
+                    UITheme.TEXT,
+                    ^
+  symbol:   variable UITheme
+  location: class PlinkoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1073: error: cannot find symbol
+                                ? UITheme.GOOD
+                                  ^
+  symbol:   variable UITheme
+  location: class PlinkoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1074: error: cannot find symbol
+                                : UITheme.BAD,
+                                  ^
+  symbol:   variable UITheme
+  location: class PlinkoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1087: error: cannot find symbol
+                    UITheme.ACCENT_PLINKO,
+                    ^
+  symbol:   variable UITheme
+  location: class PlinkoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1129: error: cannot find symbol
+                            UITheme.ACCENT_PLINKO);
+                            ^
+  symbol:   variable UITheme
+  location: class PlinkoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1153: error: cannot find symbol
+                        ? UITheme.withAlpha(UITheme.GOOD, last ? 0.70f : 0.32f)
+                                            ^
+  symbol:   variable UITheme
+  location: class PlinkoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1153: error: cannot find symbol
+                        ? UITheme.withAlpha(UITheme.GOOD, last ? 0.70f : 0.32f)
+                          ^
+  symbol:   variable UITheme
+  location: class PlinkoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1154: error: cannot find symbol
+                        : UITheme.withAlpha(UITheme.BAD, last ? 0.62f : 0.28f);
+                                            ^
+  symbol:   variable UITheme
+  location: class PlinkoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1154: error: cannot find symbol
+                        : UITheme.withAlpha(UITheme.BAD, last ? 0.62f : 0.28f);
+                          ^
+  symbol:   variable UITheme
+  location: class PlinkoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1168: error: cannot find symbol
+                        UITheme.TEXT);
+                        ^
+  symbol:   variable UITheme
+  location: class PlinkoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1184: error: cannot find symbol
+                        UITheme.ACCENT,
+                        ^
+  symbol:   variable UITheme
+  location: class PlinkoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1183: error: cannot find symbol
+                int color = UITheme.withAlpha(
+                            ^
+  symbol:   variable UITheme
+  location: class PlinkoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1245: error: cannot find symbol
+                        UITheme.TEXT_DIM);
+                        ^
+  symbol:   variable UITheme
+  location: class UpgraderScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1269: error: cannot find symbol
+                    UITheme.TEXT);
+                    ^
+  symbol:   variable UITheme
+  location: class UpgraderScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1278: error: cannot find symbol
+                    UITheme.ACCENT_UPGRADER);
+                    ^
+  symbol:   variable UITheme
+  location: class UpgraderScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1287: error: cannot find symbol
+                    chance >= 50 ? UITheme.GOOD : UITheme.WARN);
+                                   ^
+  symbol:   variable UITheme
+  location: class UpgraderScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1287: error: cannot find symbol
+                    chance >= 50 ? UITheme.GOOD : UITheme.WARN);
+                                                  ^
+  symbol:   variable UITheme
+  location: class UpgraderScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1302: error: cannot find symbol
+                    UITheme.ACCENT_UPGRADER,
+                    ^
+  symbol:   variable UITheme
+  location: class UpgraderScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1312: error: cannot find symbol
+                    UITheme.TEXT_DIM);
+                    ^
+  symbol:   variable UITheme
+  location: class UpgraderScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1325: error: cannot find symbol
+            graphics.fill(x, y, x + w, y + 12, UITheme.BAD);
+                                               ^
+  symbol:   variable UITheme
+  location: class UpgraderScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1326: error: cannot find symbol
+            graphics.fill(x, y, x + successWidth, y + 12, UITheme.GOOD);
+                                                          ^
+  symbol:   variable UITheme
+  location: class UpgraderScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1327: error: cannot find symbol
+            graphics.outline(x, y, w, 12, UITheme.STROKE);
+                                          ^
+  symbol:   variable UITheme
+  location: class UpgraderScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1345: error: cannot find symbol
+                    UITheme.TEXT);
+                    ^
+  symbol:   variable UITheme
+  location: class UpgraderScreen
+78 errors
+
+> Task :compileJava FAILED
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1796574001340.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/Durarhka-MOD/Durarhka-MOD/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler output below.
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:7: error: cannot find symbol
+  import com.orimind.arcadebox.client.ui.UITheme;
+                                        ^
+    symbol:   class UITheme
+    location: package com.orimind.arcadebox.client.ui
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:70: error: cannot find symbol
+              graphics.fill(x, y, x + w, y + h, UITheme.PANEL);
+                                                ^
+    symbol:   variable UITheme
+    location: class UI
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:71: error: cannot find symbol
+              graphics.outline(x, y, w, h, UITheme.STROKE);
+                                           ^
+    symbol:   variable UITheme
+    location: class UI
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:83: error: cannot find symbol
+              int background = hovered ? UITheme.PANEL_HOVER : UITheme.PANEL;
+                                         ^
+    symbol:   variable UITheme
+    location: class UI
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:83: error: cannot find symbol
+              int background = hovered ? UITheme.PANEL_HOVER : UITheme.PANEL;
+                                                               ^
+    symbol:   variable UITheme
+    location: class UI
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:92: error: cannot find symbol
+                      hovered ? UITheme.withAlpha(accent, 0.85f) : UITheme.STROKE);
+                                ^
+    symbol:   variable UITheme
+    location: class UI
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:92: error: cannot find symbol
+                      hovered ? UITheme.withAlpha(accent, 0.85f) : UITheme.STROKE);
+                                                                   ^
+    symbol:   variable UITheme
+    location: class UI
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:111: error: cannot find symbol
+                  background = UITheme.blend(UITheme.PANEL_HOVER, accent, 0.24f);
+                                             ^
+    symbol:   variable UITheme
+    location: class UI
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:111: error: cannot find symbol
+                  background = UITheme.blend(UITheme.PANEL_HOVER, accent, 0.24f);
+                               ^
+    symbol:   variable UITheme
+    location: class UI
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:113: error: cannot find symbol
+                  background = UITheme.PANEL;
+                               ^
+    symbol:   variable UITheme
+    location: class UI
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:129: error: cannot find symbol
+                              ? (hovered ? accent : UITheme.STROKE)
+                                                    ^
+    symbol:   variable UITheme
+    location: class UI
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:130: error: cannot find symbol
+                              : UITheme.STROKE_SOFT);
+                                ^
+    symbol:   variable UITheme
+    location: class UI
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:137: error: cannot find symbol
+                      active ? UITheme.TEXT : UITheme.TEXT_FAINT);
+                               ^
+    symbol:   variable UITheme
+    location: class UI
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:137: error: cannot find symbol
+                      active ? UITheme.TEXT : UITheme.TEXT_FAINT);
+                                              ^
+    symbol:   variable UITheme
+    location: class UI
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:159: error: cannot find symbol
+                      hovered ? UITheme.ACCENT : 0xFF77777F);
+                                ^
+    symbol:   variable UITheme
+    location: class UI
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:219: error: cannot find symbol
+                      UITheme.BG,
+                      ^
+    symbol:   variable UITheme
+    location: class BaseArcadeScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:232: error: cannot find symbol
+                      UITheme.TEXT,
+                      ^
+    symbol:   variable UITheme
+    location: class BaseArcadeScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:242: error: cannot find symbol
+                      UITheme.ACCENT,
+                      ^
+    symbol:   variable UITheme
+    location: class BaseArcadeScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:252: error: cannot find symbol
+                      UITheme.STROKE);
+                      ^
+    symbol:   variable UITheme
+    location: class BaseArcadeScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:338: error: cannot find symbol
+                      UITheme.TEXT_DIM);
+                      ^
+    symbol:   variable UITheme
+    location: class MenuScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:347: error: cannot find symbol
+                      UITheme.ACCENT_DURAK,
+                      ^
+    symbol:   variable UITheme
+    location: class MenuScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:356: error: cannot find symbol
+                      UITheme.ACCENT_UNO,
+                      ^
+    symbol:   variable UITheme
+    location: class MenuScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:365: error: cannot find symbol
+                      UITheme.ACCENT_PLINKO,
+                      ^
+    symbol:   variable UITheme
+    location: class MenuScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:374: error: cannot find symbol
+                      UITheme.ACCENT_UPGRADER,
+                      ^
+    symbol:   variable UITheme
+    location: class MenuScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:423: error: cannot find symbol
+                      UITheme.TEXT,
+                      ^
+    symbol:   variable UITheme
+    location: class MenuScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:431: error: cannot find symbol
+                      UITheme.TEXT_DIM,
+                      ^
+    symbol:   variable UITheme
+    location: class MenuScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:490: error: cannot find symbol
+                      UITheme.TEXT_DIM,
+                      ^
+    symbol:   variable UITheme
+    location: class DurakScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:500: error: cannot find symbol
+                      game.trumpCard.red() ? 0xFFFF6B6B : UITheme.TEXT,
+                                                          ^
+    symbol:   variable UITheme
+    location: class DurakScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:521: error: cannot find symbol
+                          UITheme.ACCENT_DURAK);
+                          ^
+    symbol:   variable UITheme
+    location: class DurakScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:528: error: cannot find symbol
+                          UITheme.ACCENT_DURAK,
+                          ^
+    symbol:   variable UITheme
+    location: class DurakScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:541: error: cannot find symbol
+                          UITheme.TEXT);
+                          ^
+    symbol:   variable UITheme
+    location: class DurakScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:549: error: cannot find symbol
+                              UITheme.ACCENT_DURAK,
+                              ^
+    symbol:   variable UITheme
+    location: class DurakScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:561: error: cannot find symbol
+                              UITheme.BAD,
+                              ^
+    symbol:   variable UITheme
+    location: class DurakScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:584: error: cannot find symbol
+                          UITheme.ACCENT_DURAK);
+                          ^
+    symbol:   variable UITheme
+    location: class DurakScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:788: error: cannot find symbol
+                          game.winner == 0 ? UITheme.GOOD : UITheme.BAD);
+                                             ^
+    symbol:   variable UITheme
+    location: class UnoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:788: error: cannot find symbol
+                          game.winner == 0 ? UITheme.GOOD : UITheme.BAD);
+                                                            ^
+    symbol:   variable UITheme
+    location: class UnoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:795: error: cannot find symbol
+                          UITheme.ACCENT_UNO,
+                          ^
+    symbol:   variable UITheme
+    location: class UnoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:805: error: cannot find symbol
+                          UITheme.TEXT);
+                          ^
+    symbol:   variable UITheme
+    location: class UnoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:815: error: cannot find symbol
+                                  ? UITheme.ACCENT_UNO
+                                    ^
+    symbol:   variable UITheme
+    location: class UnoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:816: error: cannot find symbol
+                                  : UITheme.TEXT_DIM);
+                                    ^
+    symbol:   variable UITheme
+    location: class UnoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:823: error: cannot find symbol
+                          UITheme.ACCENT_UNO,
+                          ^
+    symbol:   variable UITheme
+    location: class UnoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:847: error: cannot find symbol
+                                  ? UITheme.ACCENT_UNO
+                                    ^
+    symbol:   variable UITheme
+    location: class UnoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:848: error: cannot find symbol
+                                  : UITheme.TEXT_DIM);
+                                    ^
+    symbol:   variable UITheme
+    location: class UnoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:877: error: cannot find symbol
+                          hovered ? UITheme.TEXT : UITheme.STROKE);
+                                    ^
+    symbol:   variable UITheme
+    location: class UnoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:877: error: cannot find symbol
+                          hovered ? UITheme.TEXT : UITheme.STROKE);
+                                                   ^
+    symbol:   variable UITheme
+    location: class UnoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:923: error: cannot find symbol
+                  int color = card.wild() ? UITheme.ACCENT_UPGRADER : card.color().argb;
+                                            ^
+    symbol:   variable UITheme
+    location: class UnoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:937: error: cannot find symbol
+                          hovered ? UITheme.TEXT : UITheme.STROKE);
+                                    ^
+    symbol:   variable UITheme
+    location: class UnoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:937: error: cannot find symbol
+                          hovered ? UITheme.TEXT : UITheme.STROKE);
+                                                   ^
+    symbol:   variable UITheme
+    location: class UnoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:944: error: cannot find symbol
+                          UITheme.TEXT);
+                          ^
+    symbol:   variable UITheme
+    location: class UnoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1061: error: cannot find symbol
+                      UITheme.TEXT,
+                      ^
+    symbol:   variable UITheme
+    location: class PlinkoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1073: error: cannot find symbol
+                                  ? UITheme.GOOD
+                                    ^
+    symbol:   variable UITheme
+    location: class PlinkoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1074: error: cannot find symbol
+                                  : UITheme.BAD,
+                                    ^
+    symbol:   variable UITheme
+    location: class PlinkoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1087: error: cannot find symbol
+                      UITheme.ACCENT_PLINKO,
+                      ^
+    symbol:   variable UITheme
+    location: class PlinkoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1129: error: cannot find symbol
+                              UITheme.ACCENT_PLINKO);
+                              ^
+    symbol:   variable UITheme
+    location: class PlinkoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1153: error: cannot find symbol
+                          ? UITheme.withAlpha(UITheme.GOOD, last ? 0.70f : 0.32f)
+                                              ^
+    symbol:   variable UITheme
+    location: class PlinkoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1153: error: cannot find symbol
+                          ? UITheme.withAlpha(UITheme.GOOD, last ? 0.70f : 0.32f)
+                            ^
+    symbol:   variable UITheme
+    location: class PlinkoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1154: error: cannot find symbol
+                          : UITheme.withAlpha(UITheme.BAD, last ? 0.62f : 0.28f);
+                                              ^
+    symbol:   variable UITheme
+    location: class PlinkoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1154: error: cannot find symbol
+                          : UITheme.withAlpha(UITheme.BAD, last ? 0.62f : 0.28f);
+                            ^
+    symbol:   variable UITheme
+    location: class PlinkoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1168: error: cannot find symbol
+                          UITheme.TEXT);
+                          ^
+    symbol:   variable UITheme
+    location: class PlinkoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1184: error: cannot find symbol
+                          UITheme.ACCENT,
+                          ^
+    symbol:   variable UITheme
+    location: class PlinkoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1183: error: cannot find symbol
+                  int color = UITheme.withAlpha(
+                              ^
+    symbol:   variable UITheme
+    location: class PlinkoScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1245: error: cannot find symbol
+                          UITheme.TEXT_DIM);
+                          ^
+    symbol:   variable UITheme
+    location: class UpgraderScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1269: error: cannot find symbol
+                      UITheme.TEXT);
+                      ^
+    symbol:   variable UITheme
+    location: class UpgraderScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1278: error: cannot find symbol
+                      UITheme.ACCENT_UPGRADER);
+                      ^
+    symbol:   variable UITheme
+    location: class UpgraderScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1287: error: cannot find symbol
+                      chance >= 50 ? UITheme.GOOD : UITheme.WARN);
+                                     ^
+    symbol:   variable UITheme
+    location: class UpgraderScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1287: error: cannot find symbol
+                      chance >= 50 ? UITheme.GOOD : UITheme.WARN);
+                                                    ^
+    symbol:   variable UITheme
+    location: class UpgraderScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1302: error: cannot find symbol
+                      UITheme.ACCENT_UPGRADER,
+                      ^
+    symbol:   variable UITheme
+    location: class UpgraderScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1312: error: cannot find symbol
+                      UITheme.TEXT_DIM);
+                      ^
+    symbol:   variable UITheme
+    location: class UpgraderScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1325: error: cannot find symbol
+              graphics.fill(x, y, x + w, y + 12, UITheme.BAD);
+                                                 ^
+    symbol:   variable UITheme
+    location: class UpgraderScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1326: error: cannot find symbol
+              graphics.fill(x, y, x + successWidth, y + 12, UITheme.GOOD);
+                                                            ^
+    symbol:   variable UITheme
+    location: class UpgraderScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1327: error: cannot find symbol
+              graphics.outline(x, y, w, 12, UITheme.STROKE);
+                                            ^
+    symbol:   variable UITheme
+    location: class UpgraderScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1345: error: cannot find symbol
+                      UITheme.TEXT);
+                      ^
+    symbol:   variable UITheme
+    location: class UpgraderScreen
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:50: error: cannot find symbol
+                  pressed -> Minecraft.getInstance().setScreen(new MenuScreen(event.getScreen())))
+                                                    ^
+    symbol:   method setScreen(MenuScreen)
+    location: class Minecraft
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:306: error: cannot find symbol
+              minecraft.setScreen(parent);
+                       ^
+    symbol:   method setScreen(Screen)
+    location: variable minecraft of type Minecraft
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:444: error: cannot find symbol
+                  minecraft.setScreen(new DurakScreen(this));
+                           ^
+    symbol:   method setScreen(DurakScreen)
+    location: variable minecraft of type Minecraft
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:449: error: cannot find symbol
+                  minecraft.setScreen(new UnoScreen(this));
+                           ^
+    symbol:   method setScreen(UnoScreen)
+    location: variable minecraft of type Minecraft
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:454: error: cannot find symbol
+                  minecraft.setScreen(new PlinkoScreen(this));
+                           ^
+    symbol:   method setScreen(PlinkoScreen)
+    location: variable minecraft of type Minecraft
+  /home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:459: error: cannot find symbol
+                  minecraft.setScreen(new UpgraderScreen(this));
+                           ^
+    symbol:   method setScreen(UpgraderScreen)
+    location: variable minecraft of type Minecraft
+  78 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to generate a Build Scan (powered by Develocity).
+
+* Exception is:
+org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':compileJava'.
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.lambda$executeIfValid$1(ExecuteActionsTaskExecuter.java:135)
+	at org.gradle.internal.Try$Failure.ifSuccessfulOrElse(Try.java:288)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:133)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:121)
+	at org.gradle.api.internal.tasks.execution.ProblemsTaskPathTrackingTaskExecuter.execute(ProblemsTaskPathTrackingTaskExecuter.java:41)
+	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+	at org.gradle.execution.plan.DefaultNodeExecutor.executeLocalTaskNode(DefaultNodeExecutor.java:55)
+	at org.gradle.execution.plan.DefaultNodeExecutor.execute(DefaultNodeExecutor.java:34)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:355)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:343)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:339)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:84)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:339)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:328)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:459)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:376)
+	at org.gradle.execution.plan.DefaultPlanExecutor.process(DefaultPlanExecutor.java:111)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.executeWithServices(DefaultTaskExecutionGraph.java:146)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.execute(DefaultTaskExecutionGraph.java:131)
+	at org.gradle.execution.SelectedTaskExecutionAction.execute(SelectedTaskExecutionAction.java:35)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:54)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:43)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor.execute(BuildOperationFiringBuildWorkerExecutor.java:40)
+	at org.gradle.internal.build.DefaultBuildLifecycleController.lambda$executeTasks$10(DefaultBuildLifecycleController.java:313)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTransitionController.java:266)
+	at org.gradle.internal.model.StateTransitionController.lambda$tryTransition$8(StateTransitionController.java:177)
+	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.java:45)
+	at org.gradle.internal.model.StateTransitionController.tryTransition(StateTransitionController.java:177)
+	at org.gradle.internal.build.DefaultBuildLifecycleController.executeTasks(DefaultBuildLifecycleController.java:304)
+	at org.gradle.internal.build.DefaultBuildWorkGraphController$DefaultBuildWorkGraph.runWork(DefaultBuildWorkGraphController.java:220)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.lambda$withLocksAcquired$0(DefaultWorkerLeaseService.java:269)
+	at org.gradle.internal.work.ResourceLockStatistics$1.measure(ResourceLockStatistics.java:42)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocksAcquired(DefaultWorkerLeaseService.java:267)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerLeaseService.java:259)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:127)
+	at org.gradle.composite.internal.DefaultBuildController.doRun(DefaultBuildController.java:181)
+	at org.gradle.composite.internal.DefaultBuildController.access$000(DefaultBuildController.java:50)
+	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.lambda$run$0(DefaultBuildController.java:198)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:84)
+	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.run(DefaultBuildController.java:198)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
+Caused by: org.gradle.api.internal.tasks.compile.CompilationFailedException: Compilation failed; see the compiler output below.
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:7: error: cannot find symbol
+import com.orimind.arcadebox.client.ui.UITheme;
+                                      ^
+  symbol:   class UITheme
+  location: package com.orimind.arcadebox.client.ui
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:70: error: cannot find symbol
+            graphics.fill(x, y, x + w, y + h, UITheme.PANEL);
+                                              ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:71: error: cannot find symbol
+            graphics.outline(x, y, w, h, UITheme.STROKE);
+                                         ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:83: error: cannot find symbol
+            int background = hovered ? UITheme.PANEL_HOVER : UITheme.PANEL;
+                                       ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:83: error: cannot find symbol
+            int background = hovered ? UITheme.PANEL_HOVER : UITheme.PANEL;
+                                                             ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:92: error: cannot find symbol
+                    hovered ? UITheme.withAlpha(accent, 0.85f) : UITheme.STROKE);
+                              ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:92: error: cannot find symbol
+                    hovered ? UITheme.withAlpha(accent, 0.85f) : UITheme.STROKE);
+                                                                 ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:111: error: cannot find symbol
+                background = UITheme.blend(UITheme.PANEL_HOVER, accent, 0.24f);
+                                           ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:111: error: cannot find symbol
+                background = UITheme.blend(UITheme.PANEL_HOVER, accent, 0.24f);
+                             ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:113: error: cannot find symbol
+                background = UITheme.PANEL;
+                             ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:129: error: cannot find symbol
+                            ? (hovered ? accent : UITheme.STROKE)
+                                                  ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:130: error: cannot find symbol
+                            : UITheme.STROKE_SOFT);
+                              ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:137: error: cannot find symbol
+                    active ? UITheme.TEXT : UITheme.TEXT_FAINT);
+                             ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:137: error: cannot find symbol
+                    active ? UITheme.TEXT : UITheme.TEXT_FAINT);
+                                            ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:159: error: cannot find symbol
+                    hovered ? UITheme.ACCENT : 0xFF77777F);
+                              ^
+  symbol:   variable UITheme
+  location: class UI
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:219: error: cannot find symbol
+                    UITheme.BG,
+                    ^
+  symbol:   variable UITheme
+  location: class BaseArcadeScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:232: error: cannot find symbol
+                    UITheme.TEXT,
+                    ^
+  symbol:   variable UITheme
+  location: class BaseArcadeScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:242: error: cannot find symbol
+                    UITheme.ACCENT,
+                    ^
+  symbol:   variable UITheme
+  location: class BaseArcadeScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:252: error: cannot find symbol
+                    UITheme.STROKE);
+                    ^
+  symbol:   variable UITheme
+  location: class BaseArcadeScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:338: error: cannot find symbol
+                    UITheme.TEXT_DIM);
+                    ^
+  symbol:   variable UITheme
+  location: class MenuScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:347: error: cannot find symbol
+                    UITheme.ACCENT_DURAK,
+                    ^
+  symbol:   variable UITheme
+  location: class MenuScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:356: error: cannot find symbol
+                    UITheme.ACCENT_UNO,
+                    ^
+  symbol:   variable UITheme
+  location: class MenuScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:365: error: cannot find symbol
+                    UITheme.ACCENT_PLINKO,
+                    ^
+  symbol:   variable UITheme
+  location: class MenuScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:374: error: cannot find symbol
+                    UITheme.ACCENT_UPGRADER,
+                    ^
+  symbol:   variable UITheme
+  location: class MenuScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:423: error: cannot find symbol
+                    UITheme.TEXT,
+                    ^
+  symbol:   variable UITheme
+  location: class MenuScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:431: error: cannot find symbol
+                    UITheme.TEXT_DIM,
+                    ^
+  symbol:   variable UITheme
+  location: class MenuScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:490: error: cannot find symbol
+                    UITheme.TEXT_DIM,
+                    ^
+  symbol:   variable UITheme
+  location: class DurakScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:500: error: cannot find symbol
+                    game.trumpCard.red() ? 0xFFFF6B6B : UITheme.TEXT,
+                                                        ^
+  symbol:   variable UITheme
+  location: class DurakScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:521: error: cannot find symbol
+                        UITheme.ACCENT_DURAK);
+                        ^
+  symbol:   variable UITheme
+  location: class DurakScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:528: error: cannot find symbol
+                        UITheme.ACCENT_DURAK,
+                        ^
+  symbol:   variable UITheme
+  location: class DurakScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:541: error: cannot find symbol
+                        UITheme.TEXT);
+                        ^
+  symbol:   variable UITheme
+  location: class DurakScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:549: error: cannot find symbol
+                            UITheme.ACCENT_DURAK,
+                            ^
+  symbol:   variable UITheme
+  location: class DurakScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:561: error: cannot find symbol
+                            UITheme.BAD,
+                            ^
+  symbol:   variable UITheme
+  location: class DurakScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:584: error: cannot find symbol
+                        UITheme.ACCENT_DURAK);
+                        ^
+  symbol:   variable UITheme
+  location: class DurakScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:788: error: cannot find symbol
+                        game.winner == 0 ? UITheme.GOOD : UITheme.BAD);
+                                           ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:788: error: cannot find symbol
+                        game.winner == 0 ? UITheme.GOOD : UITheme.BAD);
+                                                          ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:795: error: cannot find symbol
+                        UITheme.ACCENT_UNO,
+                        ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:805: error: cannot find symbol
+                        UITheme.TEXT);
+                        ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:815: error: cannot find symbol
+                                ? UITheme.ACCENT_UNO
+                                  ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:816: error: cannot find symbol
+                                : UITheme.TEXT_DIM);
+                                  ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:823: error: cannot find symbol
+                        UITheme.ACCENT_UNO,
+                        ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:847: error: cannot find symbol
+                                ? UITheme.ACCENT_UNO
+                                  ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:848: error: cannot find symbol
+                                : UITheme.TEXT_DIM);
+                                  ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:877: error: cannot find symbol
+                        hovered ? UITheme.TEXT : UITheme.STROKE);
+                                  ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:877: error: cannot find symbol
+                        hovered ? UITheme.TEXT : UITheme.STROKE);
+                                                 ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:923: error: cannot find symbol
+                int color = card.wild() ? UITheme.ACCENT_UPGRADER : card.color().argb;
+                                          ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:937: error: cannot find symbol
+                        hovered ? UITheme.TEXT : UITheme.STROKE);
+                                  ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:937: error: cannot find symbol
+                        hovered ? UITheme.TEXT : UITheme.STROKE);
+                                                 ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:944: error: cannot find symbol
+                        UITheme.TEXT);
+                        ^
+  symbol:   variable UITheme
+  location: class UnoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1061: error: cannot find symbol
+                    UITheme.TEXT,
+                    ^
+  symbol:   variable UITheme
+  location: class PlinkoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1073: error: cannot find symbol
+                                ? UITheme.GOOD
+                                  ^
+  symbol:   variable UITheme
+  location: class PlinkoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1074: error: cannot find symbol
+                                : UITheme.BAD,
+                                  ^
+  symbol:   variable UITheme
+  location: class PlinkoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1087: error: cannot find symbol
+                    UITheme.ACCENT_PLINKO,
+                    ^
+  symbol:   variable UITheme
+  location: class PlinkoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1129: error: cannot find symbol
+                            UITheme.ACCENT_PLINKO);
+                            ^
+  symbol:   variable UITheme
+  location: class PlinkoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1153: error: cannot find symbol
+                        ? UITheme.withAlpha(UITheme.GOOD, last ? 0.70f : 0.32f)
+                                            ^
+  symbol:   variable UITheme
+  location: class PlinkoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1153: error: cannot find symbol
+                        ? UITheme.withAlpha(UITheme.GOOD, last ? 0.70f : 0.32f)
+                          ^
+  symbol:   variable UITheme
+  location: class PlinkoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1154: error: cannot find symbol
+                        : UITheme.withAlpha(UITheme.BAD, last ? 0.62f : 0.28f);
+                                            ^
+  symbol:   variable UITheme
+  location: class PlinkoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1154: error: cannot find symbol
+                        : UITheme.withAlpha(UITheme.BAD, last ? 0.62f : 0.28f);
+                          ^
+  symbol:   variable UITheme
+  location: class PlinkoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1168: error: cannot find symbol
+                        UITheme.TEXT);
+                        ^
+  symbol:   variable UITheme
+  location: class PlinkoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1184: error: cannot find symbol
+                        UITheme.ACCENT,
+                        ^
+  symbol:   variable UITheme
+  location: class PlinkoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1183: error: cannot find symbol
+                int color = UITheme.withAlpha(
+                            ^
+  symbol:   variable UITheme
+  location: class PlinkoScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1245: error: cannot find symbol
+                        UITheme.TEXT_DIM);
+                        ^
+  symbol:   variable UITheme
+  location: class UpgraderScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1269: error: cannot find symbol
+                    UITheme.TEXT);
+                    ^
+  symbol:   variable UITheme
+  location: class UpgraderScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1278: error: cannot find symbol
+                    UITheme.ACCENT_UPGRADER);
+                    ^
+  symbol:   variable UITheme
+  location: class UpgraderScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1287: error: cannot find symbol
+                    chance >= 50 ? UITheme.GOOD : UITheme.WARN);
+                                   ^
+  symbol:   variable UITheme
+  location: class UpgraderScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1287: error: cannot find symbol
+                    chance >= 50 ? UITheme.GOOD : UITheme.WARN);
+                                                  ^
+  symbol:   variable UITheme
+  location: class UpgraderScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1302: error: cannot find symbol
+                    UITheme.ACCENT_UPGRADER,
+                    ^
+  symbol:   variable UITheme
+  location: class UpgraderScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1312: error: cannot find symbol
+                    UITheme.TEXT_DIM);
+                    ^
+  symbol:   variable UITheme
+  location: class UpgraderScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1325: error: cannot find symbol
+            graphics.fill(x, y, x + w, y + 12, UITheme.BAD);
+                                               ^
+  symbol:   variable UITheme
+  location: class UpgraderScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1326: error: cannot find symbol
+            graphics.fill(x, y, x + successWidth, y + 12, UITheme.GOOD);
+                                                          ^
+  symbol:   variable UITheme
+  location: class UpgraderScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1327: error: cannot find symbol
+            graphics.outline(x, y, w, 12, UITheme.STROKE);
+                                          ^
+  symbol:   variable UITheme
+  location: class UpgraderScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:1345: error: cannot find symbol
+                    UITheme.TEXT);
+                    ^
+  symbol:   variable UITheme
+  location: class UpgraderScreen
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:50: error: cannot find symbol
+                pressed -> Minecraft.getInstance().setScreen(new MenuScreen(event.getScreen())))
+                                                  ^
+  symbol:   method setScreen(MenuScreen)
+  location: class Minecraft
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:306: error: cannot find symbol
+            minecraft.setScreen(parent);
+                     ^
+  symbol:   method setScreen(Screen)
+  location: variable minecraft of type Minecraft
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:444: error: cannot find symbol
+                minecraft.setScreen(new DurakScreen(this));
+                         ^
+  symbol:   method setScreen(DurakScreen)
+  location: variable minecraft of type Minecraft
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:449: error: cannot find symbol
+                minecraft.setScreen(new UnoScreen(this));
+                         ^
+  symbol:   method setScreen(UnoScreen)
+  location: variable minecraft of type Minecraft
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:454: error: cannot find symbol
+                minecraft.setScreen(new PlinkoScreen(this));
+                         ^
+  symbol:   method setScreen(PlinkoScreen)
+  location: variable minecraft of type Minecraft
+/home/runner/work/Durarhka-MOD/Durarhka-MOD/src/main/java/com/orimind/arcadebox/ArcadeBoxClient.java:459: error: cannot find symbol
+                minecraft.setScreen(new UpgraderScreen(this));
+                         ^
+  symbol:   method setScreen(UpgraderScreen)
+  location: variable minecraft of type Minecraft
+78 errors
+	at org.gradle.api.internal.tasks.compile.JdkJavaCompiler.execute(JdkJavaCompiler.java:89)
+	at org.gradle.api.internal.tasks.compile.JdkJavaCompiler.execute(JdkJavaCompiler.java:50)
+	at org.gradle.api.internal.tasks.compile.NormalizingJavaCompiler.delegateAndHandleErrors(NormalizingJavaCompiler.java:98)
+	at org.gradle.api.internal.tasks.compile.NormalizingJavaCompiler.execute(NormalizingJavaCompiler.java:52)
+	at org.gradle.api.internal.tasks.compile.NormalizingJavaCompiler.execute(NormalizingJavaCompiler.java:38)
+	at org.gradle.api.internal.tasks.compile.AnnotationProcessorDiscoveringCompiler.execute(AnnotationProcessorDiscoveringCompiler.java:52)
+	at org.gradle.api.internal.tasks.compile.AnnotationProcessorDiscoveringCompiler.execute(AnnotationProcessorDiscoveringCompiler.java:38)
+	at org.gradle.api.internal.tasks.compile.ModuleApplicationNameWritingCompiler.execute(ModuleApplicationNameWritingCompiler.java:46)
+	at org.gradle.api.internal.tasks.compile.ModuleApplicationNameWritingCompiler.execute(ModuleApplicationNameWritingCompiler.java:36)
+	at org.gradle.jvm.toolchain.internal.DefaultToolchainJavaCompiler.execute(DefaultToolchainJavaCompiler.java:57)
+	at org.gradle.api.tasks.compile.JavaCompile.lambda$createToolchainCompiler$3(JavaCompile.java:206)
+	at org.gradle.api.internal.tasks.compile.CleaningJavaCompiler.execute(CleaningJavaCompiler.java:53)
+	at org.gradle.api.internal.tasks.compile.incremental.IncrementalCompilerFactory.lambda$createRebuildAllCompiler$0(IncrementalCompilerFactory.java:55)
+	at org.gradle.api.internal.tasks.compile.incremental.SelectiveCompiler.execute(SelectiveCompiler.java:70)
+	at org.gradle.api.internal.tasks.compile.incremental.SelectiveCompiler.execute(SelectiveCompiler.java:44)
+	at org.gradle.api.internal.tasks.compile.incremental.IncrementalResultStoringCompiler.execute(IncrementalResultStoringCompiler.java:66)
+	at org.gradle.api.internal.tasks.compile.incremental.IncrementalResultStoringCompiler.execute(IncrementalResultStoringCompiler.java:52)
+	at org.gradle.api.internal.tasks.compile.CompileJavaBuildOperationReportingCompiler$1.call(CompileJavaBuildOperationReportingCompiler.java:64)
+	at org.gradle.api.internal.tasks.compile.CompileJavaBuildOperationReportingCompiler$1.call(CompileJavaBuildOperationReportingCompiler.java:48)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.api.internal.tasks.compile.CompileJavaBuildOperationReportingCompiler.execute(CompileJavaBuildOperationReportingCompiler.java:48)
+	at org.gradle.api.tasks.compile.JavaCompile.performCompilation(JavaCompile.java:224)
+	at org.gradle.api.tasks.compile.JavaCompile.performIncrementalCompilation(JavaCompile.java:165)
+	at org.gradle.api.tasks.compile.JavaCompile.compile(JavaCompile.java:150)
+	at org.gradle.internal.reflect.JavaMethod.invoke(JavaMethod.java:125)
+	at org.gradle.api.internal.project.taskfactory.IncrementalTaskAction.doExecute(IncrementalTaskAction.java:45)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:51)
+	at org.gradle.api.internal.project.taskfactory.IncrementalTaskAction.execute(IncrementalTaskAction.java:26)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:29)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$3.run(TaskExecution.java:252)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:29)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:26)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:47)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeAction(TaskExecution.java:237)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeActions(TaskExecution.java:220)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeWithPreviousOutputFiles(TaskExecution.java:203)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.execute(TaskExecution.java:170)
+	at org.gradle.internal.execution.steps.ExecuteStep.executeInternal(ExecuteStep.java:105)
+	at org.gradle.internal.execution.steps.ExecuteStep.access$000(ExecuteStep.java:44)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:59)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:56)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:56)
+	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:44)
+	at org.gradle.internal.execution.steps.CancelExecutionStep.execute(CancelExecutionStep.java:42)
+	at org.gradle.internal.execution.steps.TimeoutStep.executeWithoutTimeout(TimeoutStep.java:75)
+	at org.gradle.internal.execution.steps.TimeoutStep.execute(TimeoutStep.java:55)
+	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:50)
+	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:28)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:68)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:38)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:61)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:26)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:69)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:46)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:39)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:28)
+	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(BuildCacheStep.java:189)
+	at org.gradle.internal.execution.steps.BuildCacheStep.executeAndStoreInCache(BuildCacheStep.java:145)
+	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$executeWithCache$4(BuildCacheStep.java:101)
+	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$executeWithCache$5(BuildCacheStep.java:101)
+	at org.gradle.internal.Try$Success.map(Try.java:170)
+	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithCache(BuildCacheStep.java:85)
+	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$0(BuildCacheStep.java:74)
+	at org.gradle.internal.Either$Left.fold(Either.java:116)
+	at org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:73)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:48)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:46)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:35)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUpToDateStep.java:75)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(SkipUpToDateStep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:35)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:49)
+	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:27)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:71)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:39)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:64)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:35)
+	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:62)
+	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:40)
+	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:76)
+	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:45)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.executeWithNonEmptySources(AbstractSkipEmptyWorkStep.java:136)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:66)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:38)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedStep.execute(MarkSnapshottingInputsStartedStep.java:38)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:36)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:23)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:75)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:41)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$execute$0(AssignMutableWorkspaceStep.java:35)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(TaskExecution.java:297)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:31)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:22)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:40)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:23)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.lambda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:39)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:46)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:34)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:44)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:31)
+	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(DefaultExecutionEngine.java:64)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:132)
+	... 61 more
+
 
 Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
 
@@ -49,5 +1417,5 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 27s
-5 actionable tasks: 5 executed
+BUILD FAILED in 14s
+2 actionable tasks: 2 executed
